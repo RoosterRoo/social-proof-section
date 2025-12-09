@@ -155,59 +155,34 @@ body::after {
 
 @media only screen and (min-width: 426px) {
   .container {
+    margin: 5rem;
     display: grid;
-    padding: 3rem;
-    grid-template-columns: 40% 60%;
+    grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
     grid-template-areas:
       'a b'
       'c c';
   }
   .hero {
-    grid-area: 'a';
-  }
-  .hero h1 {
-    text-align: left;
-    padding-left: 0;
-  }
-
-  .hero p {
-    text-align: left;
+    grid-area: a;
   }
   .ratings {
-    grid-area: 'b';
+    grid-area: b;
+    margin: 0 4rem;
   }
   .buyers {
-    grid-area: 'c';
-    display: flex;
+    grid-area: c;
   }
-
   .reviews {
-    padding: 1rem;
-    width: 70%;
     flex-direction: row;
-    justify-content: flex-start;
-    align-self: flex-start;
   }
-
-  .stars {
-    margin-bottom: 0;
-    margin-right: 0.5rem;
-  }
-
   .reportguru {
-    padding: 1rem;
-    width: 70%;
     flex-direction: row;
-    justify-content: flex-start;
   }
-
   .besttech {
-    padding: 1rem;
-    width: 70%;
-    align-self: flex-end;
     flex-direction: row;
-    justify-content: flex-start;
+  }
+  .stars {
     margin-bottom: 0;
   }
 }
