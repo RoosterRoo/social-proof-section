@@ -153,36 +153,66 @@ body::after {
   line-height: 1.5rem;
 }
 
-@media only screen and (min-width: 426px) {
+@media only screen and (min-width: 769px) {
   .container {
-    margin: 5rem;
+    margin: 4rem;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr 1fr;
+    grid-template-rows: fit-content 1fr;
     grid-template-areas:
       'a b'
       'c c';
+    gap: 2rem;
   }
   .hero {
     grid-area: a;
   }
   .ratings {
     grid-area: b;
-    margin: 0 4rem;
   }
   .buyers {
     grid-area: c;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 4rem 0;
   }
+
+  .buyer {
+    width: 30%;
+    min-height: 100%;
+    /* margin: 0;  */
+  }
+
+  .buyer:nth-child(1) {
+    align-self: flex-end;
+  }
+  .buyer:nth-child(2) {
+    align-self: center;
+  }
+  .buyer:nth-child(3) {
+    align-self: flex-start;
+  }
+
   .reviews {
     flex-direction: row;
+    width: fit-content;
+    align-self: flex-start;
+    padding: 1rem 2rem 1rem 1rem;
   }
   .reportguru {
     flex-direction: row;
+    width: fit-content;
+    padding: 1rem 2rem 1rem 1rem;
   }
   .besttech {
     flex-direction: row;
+    width: fit-content;
+    align-self: flex-end;
+    padding: 1rem 2rem 1rem 1rem;
   }
   .stars {
     margin-bottom: 0;
+    margin-right: 2rem;
   }
 }
